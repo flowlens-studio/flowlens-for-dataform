@@ -1,0 +1,21 @@
+name: Feature Request / Workflow Idea
+description: Suggest a capability that would save your team time or improve Dataform workflows
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: What problem or workflow would this solve?
+      placeholder: "e.g., Exporting an interactive lineage HTML report to share with stakeholders, or flagging potential JOIN fan-outs during PR reviews..."
+    validations:
+      required: true
+  - type: dropdown
+    id: context
+    attributes:
+      label: How do you primarily use Dataform?
+      options:
+        - Individual Analytics / Data Engineer
+        - Team Tech Lead / Data Architect
+        - Data / Cloud Consultant (Client Delivery)
+        - Other

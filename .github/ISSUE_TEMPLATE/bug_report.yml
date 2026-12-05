@@ -1,0 +1,27 @@
+name: Bug Report / SQL Parsing Edge Case
+description: Report a rendering issue, compilation hiccup, or BigQuery SQL / SQLX edge case
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **FlowLens for Dataform**! Please share only **redacted / minimal SQL snippets**—never paste proprietary table data or credentials.
+  - type: input
+    id: env
+    attributes:
+      label: Environment (Extension Version · Editor · OS)
+      placeholder: "e.g., FlowLens v0.9.3 · VS Code 1.96 (or Cursor) · macOS"
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Briefly describe what you expected vs. what appeared in the graph or editor.
+    validations:
+      required: true
+  - type: textarea
+    id: sql_sample
+    attributes:
+      label: Minimal Redacted SQLX / SQL Snippet (Optional)
+      description: If related to CTE, JOIN ON, Grain, or Data Type inference, a 5–15 line dummy query helps us fix it within 24h!
+      render: sql
