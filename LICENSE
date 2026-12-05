@@ -1,0 +1,35 @@
+FlowLens Software License Agreement
+Copyright (c) 2026 FlowLens Studio. All rights reserved.
+
+1. GRANT OF LICENSE
+Subject to the terms of this Agreement, FlowLens Studio grants you a revocable,
+non-exclusive, non-transferable, worldwide license to install and use the
+"FlowLens for Dataform" extension ("Software") in Visual Studio Code and
+compatible editors (including Cursor, Windsurf, and Antigravity) for both
+personal and internal commercial development purposes.
+
+2. RESTRICTIONS
+You may NOT:
+(a) copy, modify, adapt, translate, or create derivative works of the Software;
+(b) reverse engineer, decompile, disassemble, or otherwise attempt to derive
+    the source code of the Software, except to the extent expressly permitted
+    by applicable law;
+(c) redistribute, sublicense, rent, lease, sell, or republish the Software (or
+    any modified or repackaged version thereof) to any extension marketplace,
+    registry, or third party without prior written permission from FlowLens Studio;
+(d) remove or alter any proprietary notices, labels, or marks on the Software.
+
+3. OPEN-SOURCE COMPONENTS
+This distribution bundles unmodified third-party open-source libraries (such as
+@dataform/core under the Apache License 2.0, and React, React Flow, elkjs, and
+js-yaml under the MIT License), which remain governed by their respective
+open-source licenses as listed in THIRD_PARTY_NOTICES.md.
+
+4. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
