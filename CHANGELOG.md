@@ -2,6 +2,10 @@
 
 All notable changes to **FlowLens for Dataform** are documented in this file.
 
+## [0.9.2] - 2026-12-05
+
+- Added high-resolution visual walkthrough screenshots for Project Graph, Model Graph, and BigQuery Data Type inspection.
+
 ## [0.9.1] - 2026-12-05
 
 - Streamlined Marketplace overview documentation for faster onboarding.
